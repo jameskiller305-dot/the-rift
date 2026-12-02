@@ -1,0 +1,18 @@
+name: TheRift
+main: dev.therift.TheRiftPlugin
+version: 1.0.0
+api-version: '1.21'
+load: POSTWORLD
+description: Fall into the void, meet the voice, wake up in The Rift. Castle, boss and the Nightshade sword.
+commands:
+  rift:
+    description: Travel around The Rift / spawn the boss
+    usage: /rift <enter|leave|castle|boss>
+    permission: therift.admin
+  nightshade:
+    description: Give the Nightshade sword
+    usage: /nightshade give [player]
+    permission: therift.admin
+permissions:
+  therift.admin:
+    default: op

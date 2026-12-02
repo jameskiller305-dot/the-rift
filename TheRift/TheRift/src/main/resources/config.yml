@@ -1,0 +1,7 @@
+# Castle position inside The Rift (built automatically the first time the world loads)
+castle:
+  x: 150
+  z: 150
+  base-y: 82
+# Minutes before the boss can respawn after being killed
+boss-respawn-minutes: 30
